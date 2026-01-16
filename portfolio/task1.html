@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My Portfolio</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background-color: #f4f4f4;
+            color: #333;
+        }
+
+       h1{
+        background-color: #00aced;
+        color:white;
+       }
+       
+        header {
+            background-color: #222;
+            color: white;
+            padding: 30px 0;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 36px;
+        }
+
+        header p {
+            font-size: 18px;
+            margin-top: 10px;
+        }
+
+       
+        section {
+            padding: 40px;
+            margin: 20px auto;
+            max-width: 1000px;
+            background: white;
+            border-radius: 8px;
+        }
+
+        section h2 {
+            margin-bottom: 20px;
+            color: #222;
+            text-align: center;
+        }
+
+        .about {
+            display: flex;
+            gap: 30px;
+            align-items: center;
+        }
+
+        .about img {
+            width: 180px;
+            height: 180px;
+            border-radius: 50%;
+            border: 4px solid #222;
+        }
+
+        .about p {
+            font-size: 16px;
+            line-height: 1.6;
+        }
+
+      
+        .skills ul {
+            list-style: none;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 15px;
+            text-align: center;
+        }
+
+        .skills li {
+            background: #222;
+            color: white;
+            padding: 12px;
+            border-radius: 5px;
+        }
+
+        
+        .projects {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .project-card {
+            border: 1px solid #ddd;
+            padding: 15px;
+            border-radius: 8px;
+            text-align: center;
+        }
+
+        .project-card img {
+            width: 100%;
+            border-radius: 5px;
+        }
+
+        .project-card h3 {
+            margin: 10px 0;
+        }
+
+       
+        .resume {
+            text-align: center;
+        }
+
+        .resume a {
+            text-decoration: none;
+            background: #222;
+            color: white;
+            padding: 12px 25px;
+            border-radius: 5px;
+            display: inline-block;
+        }
+
+        
+        .contact p {
+            text-align: center;
+            font-size: 16px;
+            margin: 8px 0;
+        }
+
+       
+        footer {
+            background: #222;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 20px;
+        }
+
+        footer a {
+            color: #00aced;
+            text-decoration: none;
+        }
+    </style>
+</head>
+
+<body>
+
+    
+        <h1><center>Sathwika Jilla</center></h1>
+        <p><center style="background-color: #00aced;color:white;">Web Developer | CSBS student </center></p>
+    </header>
+
+    <section>
+        <h2>About Me</h2>
+        <div class="about me">
+            <p>
+                I am a passionate web development beginner with strong interest in
+                creating responsive and user-friendly websites. I enjoy learning new
+                technologies and improving my skills through hands-on projects.
+            </p>
+        </div>
+    </section>
+
+    
+    <section class="skills">
+        <h2>Skills</h2>
+        <ul>
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>JavaScript</li>
+            <li>Responsive Design</li>
+            <li>Git & GitHub</li>
+        </ul>
+    </section>
+
+  
+    <section>
+        <h2>Projects</h2>
+        <div class="projects">
+
+            <div class="project-card">
+                
+                <h3>Calculator App</h3>
+                <p>A simple calculator built using HTML, CSS and JavaScript.</p>
+            </div>
+
+            <div class="project-card">
+                
+                <h3>Portfolio Website</h3>
+                <p>A personal portfolio website showcasing my skills and projects.</p>
+            </div>
+
+        </div>
+    </section>
+
+    
+    <section class="resume">
+        <h2>Resume</h2>
+        <p>you can view my resume by clicking below:</p>
+        <a href="resume.html" target="_blank"
+   style="background-color: skyblue; color: white; padding: 10px 20px; text-decoration: none;">
+   View Resume
+</a>
+       
+
+    
+    <section class="contact">
+        <h2>Contact</h2>
+        <p>Email: sathwikajilla11@gmail.com</p>
+        <p>Phone: +91 7780697554</p>
+    </section>
+
+   
+    <footer>
+        <p>© 2026 Sathwika Jilla | 
+        <a href="#">For Demo Click Here</a></p>
+    </footer>
+
+</body>
+</html>
